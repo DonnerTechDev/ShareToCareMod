@@ -1,0 +1,7 @@
+{
+  "key.share_to_care.share": "Share",
+  "fml.menu.mods.info.description.share_to_care": "Hold G to offer an item. Right-click another player to accept theirs.",
+  "neoforge.screen.mods.info.description.share_to_care": "Hold G to offer an item. Right-click another player to accept theirs.",
+  "config.share_to_care.toggleSharing": "Toggle Sharing",
+  "config.share_to_care.toggleSharing.tooltip": "Press Share to offer. Press again to stop."
+}

@@ -1,0 +1,7 @@
+{
+  "key.share_to_care.share": "Поделиться",
+  "fml.menu.mods.info.description.share_to_care": "Удерживайте G, чтобы предложить предмет. Нажмите ПКМ по игроку, чтобы забрать его подарок.",
+  "neoforge.screen.mods.info.description.share_to_care": "Удерживайте G, чтобы предложить предмет. Нажмите ПКМ по игроку, чтобы забрать его подарок.",
+  "config.share_to_care.toggleSharing": "Режим переключения",
+  "config.share_to_care.toggleSharing.tooltip": "Нажмите «Поделиться», чтобы предложить предмет, и ещё раз, чтобы отменить."
+}

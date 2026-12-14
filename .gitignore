@@ -1,0 +1,11 @@
+.gradle/
+build/
+dist/
+versions/*/build/
+run/
+versions/*/run/
+versions/*/logs/
+.idea/
+*.iml
+.vscode/
+/.build.local.properties

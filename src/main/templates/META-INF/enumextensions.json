@@ -1,0 +1,13 @@
+{
+    "entries": [
+        {
+            "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+            "name": "SHARE_TO_CARE_OFFERING",
+            "constructor": "${armpose_constructor}",
+            "parameters": {
+                "class": "sharetocare/client/OfferingArmPose$EnumParams",
+                "field": "ENUM_PARAMS"
+            }
+        }
+    ]
+}
